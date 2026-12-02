@@ -151,6 +151,8 @@ section.group { margin-bottom: 44px; }
   padding: 1px 8px;
 }
 .project-desc, .activity-desc, .course-desc { margin: 0 0 6px; font-size: 14.5px; line-height: 1.6; color: #ddd2bb; }
+.project-desc strong, .activity-desc strong, .course-desc strong,
+.project-note strong, .course-impact strong, .activity-impact strong { color: var(--text); font-weight: 600; }
 
 .project-note, .course-note {
   margin: 10px 0 0;

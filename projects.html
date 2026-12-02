@@ -14,13 +14,34 @@
 
 <main>
   <p class="intro">
-    Hackathons, class projects, and self-directed learning — roughly newest first.
+    Hackathons, class projects, and self-directed learning, roughly newest first.
   </p>
 
   <div class="project-grid">
 
     <article class="project-card">
-      <div class="project-img-wrap"><img src="images/projects/router-network.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+      <div class="project-img-wrap"><img src="images/projects/thread-grid.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+      <div class="project-body">
+        <div class="project-title-row">
+          <h3 class="project-title">CUDA Vision</h3>
+          <span class="project-badge">Best Learning Project &mdash; ACC</span>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">Project Manager</span>
+          <span class="project-tag">CUDA</span>
+          <span class="project-tag">C++17</span>
+          <span class="project-tag">Thrust &amp; CUB</span>
+          <span class="project-tag">OpenMP</span>
+        </div>
+        <p class="project-desc">A semester-long GPU programming course I ran as project manager for the Aggie Coding Club: five slide decks, eight exercises with reference solutions, and a CPU-versus-GPU benchmark program. Another member and I wrote the curriculum, taught every meeting in person, and reviewed submissions as pull requests, with a third presenting over Zoom from the Galveston campus. Members ranged from freshmen to seniors and most had written no C++ and never touched a GPU, so the whole course runs on free Google Colab T4 runtimes, so nobody needed an NVIDIA card to take part. The club <strong>voted it Best Learning Project</strong> at the Fall 2026 showcase, chosen by a room of 50 to 100 students out of four projects.</p>
+        <p class="project-desc">Every exercise follows the same loop: write it, measure it, make it faster, explain the number you got. The closing artifact simulates a Gray-Scott reaction-diffusion system on a 1024&times;1024 grid, where one function compiles for both processors (OpenMP across every CPU core against one GPU thread per cell) and reports throughput on each side plus the largest divergence between the two grids, because a fast wrong answer is still wrong.</p>
+        <p class="project-note">Exercise 3 ran at about 0.5&times; on small inputs, slower than the CPU, because waking the GPU cost more than the work itself. The same code hit roughly 1,700&times; and 4,500&times; at large n. Teaching that first number mattered as much as the last two.</p>
+        <a class="project-link" href="https://github.com/WyattVO/CudaVision" target="_blank" rel="noopener">github.com/WyattVO/CudaVision &rarr;</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-img-wrap"><img src="images/projects/model-router.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
       <div class="project-body">
         <div class="project-title-row">
           <h3 class="project-title">OpenRouter + Claude Code Setup</h3>
@@ -30,12 +51,13 @@
           <span class="project-tag">OpenRouter</span>
           <span class="project-tag">LLM APIs</span>
         </div>
-        <p class="project-desc">Set up OpenRouter — a unified API that routes requests to dozens of different language models — to work alongside Claude Code, so I can pull in whichever model fits a given task from inside the same workflow I already use for coding. A personal, ongoing project in API key management, model routing, and comparing how different models perform on the same problem.</p>
+        <p class="project-desc">OpenRouter is a unified API that routes requests to dozens of language models. I wired it into Claude Code so models can be swapped out mid-workflow and each task gets the one it actually needs: a cheap, fast model for boilerplate, renaming and file shuffling, and a frontier model only where the reasoning earns it. Same tooling either way; only the backend changes.</p>
+        <p class="project-desc">The result is that pay-per-token beat a subscription for how I work: <strong>about $20 across three months of personal projects</strong>, instead of a flat monthly fee for capacity I wasn't using. Getting there meant metering real usage, finding where the spend was going, and routing around it. That is the same cost-per-unit-of-work optimization that matters once inference is a line item on someone's budget rather than a hobby expense.</p>
       </div>
     </article>
 
     <article class="project-card">
-      <div class="project-img-wrap"><img src="images/projects/shield-lock.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+      <div class="project-img-wrap"><img src="images/projects/cia-triad.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
       <div class="project-body">
         <div class="project-title-row">
           <h3 class="project-title">Cybersecurity Fundamentals — CompTIA Security+</h3>
@@ -46,12 +68,12 @@
           <span class="project-tag">CompTIA Security+</span>
           <span class="project-tag">Self-Study</span>
         </div>
-        <p class="project-desc">Studying for the CompTIA Security+ certification on my own time during my internship at IBM — network security, threats and vulnerabilities, identity and access management, and security operations. Being around real security practices day to day pushed me to build an actual foundation in cybersecurity instead of picking it up passively.</p>
+        <p class="project-desc">Free training IBM made available to its interns, which I worked through in my spare time rather than as part of my assigned project: network security, threats and vulnerabilities, identity and access management, and security operations. It cost nothing but the hours, and being around real security practices day to day pushed me to build an actual foundation in cybersecurity instead of picking it up passively.</p>
       </div>
     </article>
 
     <article class="project-card">
-      <div class="project-img-wrap"><img src="images/projects/blockchain-coin.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+      <div class="project-img-wrap"><img src="images/projects/block-chain.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
       <div class="project-body">
         <div class="project-title-row">
           <h3 class="project-title">Solana MCP Server</h3>
@@ -62,13 +84,13 @@
           <span class="project-tag">MCP</span>
           <span class="project-tag">Claude Code</span>
         </div>
-        <p class="project-desc">Built an MCP server interfacing with Solana's API to let Claude query and interact with the Solana blockchain, with a concise design put together in Claude Code. Won 1st place in its submission category at the TAMU Datathon.</p>
-        <p class="project-note">An all-night project — my group and I were thrilled it won, and it applied what we'd learned in 48 hours to something actually presentable to judges.</p>
+        <p class="project-desc">Built an MCP server interfacing with Solana's API to let Claude query and interact with the Solana blockchain, with a concise design put together in Claude Code. <strong>Won 1st place in its submission category at the TAMU Datathon.</strong></p>
+        <p class="project-note">An all-night project, and my group and I were thrilled it won. It applied what we'd learned in 48 hours to something actually presentable to judges.</p>
       </div>
     </article>
 
     <article class="project-card">
-      <div class="project-img-wrap"><img src="images/projects/shopping-cart.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+      <div class="project-img-wrap"><img src="images/projects/price-predict.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
       <div class="project-body">
         <div class="project-title-row">
           <h3 class="project-title">Innovative Shopping Cart</h3>
@@ -79,25 +101,8 @@
           <span class="project-tag">Machine Learning</span>
           <span class="project-tag">Web Scraping</span>
         </div>
-        <p class="project-desc">A web application engineered in 48 hours that used machine learning models and automated web scraping to aggregate grocery price data across stores and power an interactive cart feature that finds the best matches for a shopping list.</p>
-        <p class="project-note">This project could have been more complete — my group left early and I was left to finish and present it solo — but I'm still really proud of how it turned out.</p>
-      </div>
-    </article>
-
-    <article class="project-card">
-      <div class="project-img-wrap"><img src="images/projects/voxel-blocks.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
-      <div class="project-body">
-        <div class="project-title-row">
-          <h3 class="project-title">Veloren</h3>
-          <span class="project-badge">Open Source</span>
-        </div>
-        <div class="project-tags">
-          <span class="project-tag">Rust</span>
-          <span class="project-tag">Voxel Engine</span>
-          <span class="project-tag">Open Source</span>
-        </div>
-        <p class="project-desc">Veloren is an open-source, voxel-style game written in Rust. I've been researching how to make a meaningful first contribution — open-source work ties directly into my degree, but it's also something I'd enjoy doing for its own sake, contributing to a project that makes a community more whole.</p>
-        <a class="project-link" href="https://veloren.net/" target="_blank" rel="noopener">veloren.net &rarr;</a>
+        <p class="project-desc">A web application <strong>built in 48 hours at the TAMU Datathon and presented to Capital One</strong>, the event's sponsor. It used machine learning models and automated web scraping to aggregate grocery price data across stores, powering an interactive cart that finds the best matches for a shopping list.</p>
+        <p class="project-note">This project could have been more complete. My group left early and I was left to finish and present it solo, but I'm still really proud of how it turned out.</p>
       </div>
     </article>
 
@@ -112,7 +117,7 @@
           <span class="project-tag">Greenfoot</span>
           <span class="project-tag">Team of 3</span>
         </div>
-        <p class="project-desc">A classic Snake game built in Java using the Greenfoot IDE, with apples that sped up the game as it progressed.</p>
+        <p class="project-desc">A classic Snake game built in Java using the Greenfoot IDE, with apples that sped up the game as it progressed. My first real programming project, and <strong>written entirely by hand, with no AI assistance, because there wasn't any yet</strong>. Every bug in it was one I had to read the code to find.</p>
         <p class="project-note">Sadly the code was lost and never made it to GitHub. This project taught me the importance of teamwork, communicating with teammates, and actually uploading to GitHub for version control and keeping track of a project over time.</p>
         <a class="project-link" href="https://www.greenfoot.org/" target="_blank" rel="noopener">greenfoot.org &rarr;</a>
       </div>

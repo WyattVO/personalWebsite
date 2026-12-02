@@ -14,23 +14,111 @@
 
 <main>
   <p class="intro">
-    Coursework at Texas A&amp;M and before, most recent first. Descriptions follow the official
-    TAMU course catalog; the impact notes cover what each class built toward, plus a few personal
-    notes from along the way.
+    Computer Engineering at Texas A&amp;M, finishing in May 2027 with minors in mathematics and
+    cybersecurity. Course descriptions come from the official TAMU catalog; the notes under them
+    are mine: what each class actually built toward, and where it connected to something else.
+  </p>
+  <p class="intro">
+    The last two semesters are one project, not several courses. ECEN 403H and 404H are senior
+    design in the honors section, my design project is the research, and UGST 497 is where that research is recorded for
+    honors at zero credit hours, because it's the same work. The thesis it produces is what
+    earns Research Honors at graduation. I'm in the University Honors Program as well, though
+    finishing its requirements alongside senior design isn't a guarantee.
   </p>
 
   <section class="term">
     <div class="term-heading">
-      <h2>Fall 2026</h2>
+      <h2>Spring 2027</h2>
+      <span class="term-badge">Graduating May 2027</span>
+      <span class="term-meta">15 credit hours, plus research</span>
     </div>
     <div class="course-grid">
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/blueprint.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/thesis-doc.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
-          <div class="course-code">ECEN 403</div>
+          <div class="course-code">UGST 497 &middot; 0 credits, S/U</div>
+          <h3 class="course-title">Honors Research &mdash; Thesis</h3>
+          <p class="course-desc">The second semester of the same senior design project, and the one that produces the written thesis: the seven-stage gate's results, the defects it found, what fault injection showed each stage actually catches, and what the whole thing does and does not establish about AI-written systems code.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>Submitting and defending this is what graduates me with Research Honors. The argument it has to make is narrower than it sounds: not that the port is correct, but that a specific list of properties is now checkable by someone who was not me.</p>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <div class="course-img-wrap"><img src="images/classes/packet-filter.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-body">
+          <div class="course-code">CSCE 465</div>
+          <h3 class="course-title">Computer and Network Security</h3>
+          <p class="course-desc">Security fundamentals; operating system and network security; secret-key and public-key cryptography; hash functions and authentication; firewalls and intrusion detection systems; IPSec and VPNs; and wireless and web security.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>The breadth course for the cybersecurity minor, and the formal version of what I taught myself for Security+ while interning at IBM. Its operating-system half runs straight out of CSCE 410.</p>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <div class="course-img-wrap"><img src="images/classes/hex-to-cfg.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-body">
+          <div class="course-code">CSCE 451</div>
+          <h3 class="course-title">Software Reverse Engineering</h3>
+          <p class="course-desc">The compilation process that produces executable and raw binary code; executable file formats; disassembly and control-graph analysis; static and dynamic analysis; and case studies in obfuscation, codebreaking and malware analysis. Includes a weekly lab.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>Working out what a binary does with no source is the mirror image of my thesis, where I have 151,000 lines of source and still can't trust it. Builds on CSCE 313 and the assembly from ECEN 449; counts toward the cybersecurity minor.</p>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <div class="course-img-wrap"><img src="images/classes/anomaly-scatter.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-body">
+          <div class="course-code">CSCE 439</div>
+          <h3 class="course-title">Data Analytics for Cybersecurity</h3>
+          <p class="course-desc">The theory and algorithms behind data analytics for security: cluster analysis, supervised machine learning, anomaly detection and visualization, applied to cyber attacks, vulnerability analysis and strategic manipulation.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>The statistics side of security, and the third course for the cybersecurity minor. Finding the attack that looks like ordinary traffic is the same shape of problem as finding the defect that looks like ordinary code.</p>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <div class="course-img-wrap"><img src="images/classes/clt-convergence.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-body">
+          <div class="course-code">MATH 411</div>
+          <h3 class="course-title">Mathematical Probability</h3>
+          <p class="course-desc">Probability spaces, discrete and continuous random variables, special distributions, joint distributions, expectation, the law of large numbers and the central limit theorem.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>The proof-based version of STAT 211, and the course that completes the mathematics minor. Randomized testing is only worth what you can argue about its coverage, and that argument is a probability argument.</p>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <div class="course-img-wrap"><img src="images/classes/unit-cell.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-body">
+          <div class="course-code">MSEN 222 &middot; online</div>
+          <h3 class="course-title">Materials Science</h3>
+          <p class="course-desc">The mechanical, optical, thermal, magnetic and electrical properties of solids, and how metals, polymers, ceramics and composites differ in bonding and crystal structure. Cross-listed with MEEN 222.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>The engineering elective I need to graduate, taken in place of PHYS 222. It's also the one course in the degree that goes below the transistor, to why silicon behaves the way ECEN 454 and ECEN 475 simply assume it does.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="term">
+    <div class="term-heading">
+      <h2>Fall 2026</h2>
+      <span class="term-badge">Research capstone begins</span>
+      <span class="term-meta">14 credit hours</span>
+    </div>
+    <div class="course-grid">
+      <article class="course-card">
+        <div class="course-img-wrap"><img src="images/classes/senior-design-plan.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-body">
+          <div class="course-code">ECEN 403H &middot; Honors section</div>
           <h3 class="course-title">Electrical Design Laboratory I</h3>
-          <p class="course-desc">The design process and project engineering as practiced in industry, taken on as a team: developing and documenting a project proposal, then building an execution and validation plan. The project starts here and continues through ECEN 404.</p>
-          <p class="course-impact"><span class="impact-label">Impact:</span>The start of senior design. The project my team proposes and plans this semester is the one we build, test and report on in ECEN 404.</p>
+          <p class="course-desc">The design process and project engineering as practiced in industry: developing and documenting a project proposal, then building an execution and validation plan. The project starts here and continues through ECEN 404.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>Senior design, and my design project is the research itself: the test gate in the card next to this one. The honors section meant picking my own advisor rather than being assigned a team project, so I'm working under <strong>Dr. Paul Gratz</strong>, whose research is in computer architecture, which is exactly where the correctness of a CPU emulator lives. The proposal and validation plan written this semester are what ECEN 404H executes.</p>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <div class="course-img-wrap"><img src="images/classes/trace-diff.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-body">
+          <div class="course-code">UGST 497 &middot; 0 credits, S/U</div>
+          <h3 class="course-title">Honors Research &mdash; the Same Project</h3>
+          <p class="course-desc">Where senior design is recorded as honors research. It carries no credit hours because it isn't a second project: it's ECEN 403's, written up to a thesis standard. The project is a trace-based differential test gate for an AI-assisted port of the CHERI capability extensions to QEMU 10.2 and 11.0: about 1,300 commits and 151,000 inserted lines across 445 files, judged against the Cambridge Sail CHERI-RISC-V specification model, a second CHERI emulator, a bare-metal bench, a CheriBSD boot and unmodified upstream QEMU.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>Zero credit hours and the largest thing I've built. It found 31 defects, three of them security-relevant, including a store-conditional that checked load permission, so a read-only capability could write memory. That code compiled, booted an OS, and passed every test the project had.</p>
         </div>
       </article>
 
@@ -45,7 +133,7 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/os-layers.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/protection-rings.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">CSCE 410</div>
           <h3 class="course-title">Operating Systems</h3>
@@ -55,7 +143,7 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/speech-bubble.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/lectern-slide.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">CSCE 481 &middot; 1 credit</div>
           <h3 class="course-title">Seminar</h3>
@@ -65,12 +153,12 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/globe.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/kinship-chart.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ANTH 210</div>
           <h3 class="course-title">Social and Cultural Anthropology</h3>
-          <p class="course-desc">A core anthropology course examining human cultures and societies — kinship, belief systems, economics, and social organization — through a cross-cultural, comparative lens.</p>
-          <p class="course-impact"><span class="impact-label">Impact:</span>A required look outside engineering — a reminder that the systems I build are used by people shaped by very different cultures and assumptions.</p>
+          <p class="course-desc">A core anthropology course examining human cultures and societies (kinship, belief systems, economics, and social organization) through a cross-cultural, comparative lens.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>A required look outside engineering, and a reminder that the systems I build are used by people shaped by very different cultures and assumptions.</p>
         </div>
       </article>
     </div>
@@ -84,7 +172,7 @@
     </div>
     <div class="course-grid">
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/complexity-curve.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/recursion-tree.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">CSCE 411</div>
           <h3 class="course-title">Design and Analysis of Algorithms</h3>
@@ -101,7 +189,7 @@
     </div>
     <div class="course-grid">
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/transistor.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/cmos-inverter.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ECEN 454</div>
           <h3 class="course-title">Digital Integrated Circuit Design</h3>
@@ -111,7 +199,7 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/microprocessor.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/address-decode.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ECEN 449</div>
           <h3 class="course-title">Microprocessor Systems Design</h3>
@@ -121,7 +209,7 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/resistor-opamp.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/opamp-feedback.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ECEN 325</div>
           <h3 class="course-title">Electronics</h3>
@@ -149,27 +237,27 @@
     </div>
     <div class="course-grid">
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/statistics-chart.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/normal-tail.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">STAT 211</div>
           <h3 class="course-title">Principles of Statistics I</h3>
           <p class="course-desc">Data summaries, probability distributions, sampling distributions, hypothesis testing, and regression.</p>
-          <p class="course-impact"><span class="impact-label">Impact:</span>Statistics literacy that's paid off in every lab report and dataset since — knowing when a result is actually significant.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>Statistics literacy that's paid off in every lab report and dataset since: knowing when a result is actually significant.</p>
         </div>
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/matrix.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/eigenvector.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">MATH 311</div>
           <h3 class="course-title">Topics in Applied Mathematics I</h3>
-          <p class="course-desc">Linear algebra — matrices, vector spaces, eigenvalues — paired with vector calculus: gradient, divergence, curl, and the integral theorems.</p>
+          <p class="course-desc">Linear algebra (matrices, vector spaces, eigenvalues) paired with vector calculus: gradient, divergence, curl, and the integral theorems.</p>
           <p class="course-impact"><span class="impact-label">Impact:</span>The linear algebra here is the backbone behind everything from computer graphics to machine learning.</p>
         </div>
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/sine-wave.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/fourier-pair.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ECEN 314</div>
           <h3 class="course-title">Signals and Systems</h3>
@@ -179,12 +267,12 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/terminal.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/ipc-pipe.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">CSCE 313 (Honors)</div>
           <h3 class="course-title">Introduction to Computer Systems</h3>
           <p class="course-desc">System support for application programs, both on a single machine and over a network: the OS–application interface, inter-process communication, system and network programming, and basic computer security, with hands-on lab assignments.</p>
-          <p class="course-impact"><span class="impact-label">Impact:</span>First class where the OS stopped being invisible — writing code that talks directly to processes and the network. It's the prerequisite for Operating Systems (CSCE 410).</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>First class where the OS stopped being invisible, writing code that talks directly to processes and the network. It's the prerequisite for Operating Systems (CSCE 410).</p>
         </div>
       </article>
     </div>
@@ -199,7 +287,7 @@
     </div>
     <div class="course-grid">
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/multicore-grid.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/cache-hierarchy.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ECEN 469</div>
           <h3 class="course-title">Advanced Computer Architecture</h3>
@@ -209,12 +297,12 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/cpu-chip.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/pipeline-stages.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ECEN 350</div>
           <h3 class="course-title">Computer Architecture and Design</h3>
           <p class="course-desc">Using register transfer languages and simulation tools to describe and simulate how a computer operates; central processing unit organization, and input/output and memory system architectures.</p>
-          <p class="course-impact"><span class="impact-label">Impact:</span>Demystified what a CPU actually does between fetching an instruction and executing it — the biggest lightbulb moment of the degree so far.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>Demystified what a CPU actually does between fetching an instruction and executing it, the biggest lightbulb moment of the degree so far.</p>
         </div>
       </article>
     </div>
@@ -227,7 +315,7 @@
     </div>
     <div class="course-grid">
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/diff-eq.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/slope-field.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">MATH 308</div>
           <h3 class="course-title">Differential Equations</h3>
@@ -237,7 +325,7 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/circuit.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/rlc-mesh.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ECEN 214</div>
           <h3 class="course-title">Electrical Circuit Theory</h3>
@@ -247,7 +335,7 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/venn-diagram.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/state-machine.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">CSCE 222</div>
           <h3 class="course-title">Discrete Structures for Computing</h3>
@@ -257,7 +345,7 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/binary-tree.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/bst-path.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">CSCE 221</div>
           <h3 class="course-title">Data Structures and Algorithms</h3>
@@ -274,18 +362,18 @@
     </div>
     <div class="course-grid">
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/logic-gates.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/karnaugh-map.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ECEN 248</div>
           <h3 class="course-title">Introduction to Digital Systems Design</h3>
           <p class="course-desc">Combinational and sequential digital system design techniques, and the design of practical digital systems. Includes a weekly lab.</p>
-          <p class="course-note">Taught basic gates and Boolean logic, expanding into the more physical side of technology — exciting as a Computer Engineering major.</p>
+          <p class="course-note">Taught basic gates and Boolean logic, expanding into the more physical side of technology, which was exciting as a Computer Engineering major.</p>
           <p class="course-impact"><span class="impact-label">Impact:</span>The first time hardware stopped being a black box. It's the prerequisite for ECEN 350, ECEN 449 and ECEN 454.</p>
         </div>
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/cpp-logo.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/heap-pointer.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">CSCE 120</div>
           <h3 class="course-title">Program Design and Concepts</h3>
@@ -296,13 +384,13 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/python-logo.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/csv-to-plot.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">ENGR 102</div>
           <h3 class="course-title">Engineering Lab I: Computation</h3>
-          <p class="course-desc">The required first-year engineering computation course at Texas A&amp;M — Python for engineering problem solving, covering numerical methods, data analysis, and simulation.</p>
+          <p class="course-desc">The required first-year engineering computation course at Texas A&amp;M: Python for engineering problem solving, covering numerical methods, data analysis, and simulation.</p>
           <p class="course-note">My first college coding class, and my first time using Python. A project I remember fondly: parsing 50 years of weather data from a CSV file to find averages, maxes, and mins.</p>
-          <p class="course-impact"><span class="impact-label">Impact:</span>First real taste of using code to solve an engineering problem instead of just an assignment — turning raw data into an actual answer.</p>
+          <p class="course-impact"><span class="impact-label">Impact:</span>First real taste of using code to solve an engineering problem instead of just an assignment: turning raw data into an actual answer.</p>
         </div>
       </article>
     </div>
@@ -314,7 +402,7 @@
     </div>
     <div class="course-grid">
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/java-logo.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/class-diagram.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">Senior year</div>
           <h3 class="course-title">AP Computer Science A</h3>
@@ -325,7 +413,7 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/javascript-logo.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/script-braces.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">Junior year</div>
           <h3 class="course-title">Computer Science B</h3>
@@ -336,11 +424,11 @@
       </article>
 
       <article class="course-card">
-        <div class="course-img-wrap"><img src="images/classes/scratch-logo.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
+        <div class="course-img-wrap"><img src="images/classes/block-stack.svg" alt="" onerror="this.parentElement.style.display='none'"></div>
         <div class="course-body">
           <div class="course-code">Sophomore year</div>
           <h3 class="course-title">AP Computer Science Principles</h3>
-          <p class="course-desc">An introductory, language-agnostic AP course covering the big ideas of computing — algorithms, data, the internet, and computing's impact — built around creating projects rather than mastering one language.</p>
+          <p class="course-desc">An introductory, language-agnostic AP course covering the big ideas of computing (algorithms, data, the internet, and computing's impact), built around creating projects rather than mastering one language.</p>
           <p class="course-note">This was my first ever coding class. It used Scratch, a block-coding website, to make projects.</p>
           <p class="course-impact"><span class="impact-label">Impact:</span>Opened the door to computer science as a career path and showed that programming could be creative, not just technical.</p>
         </div>

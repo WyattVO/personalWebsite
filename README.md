@@ -74,8 +74,10 @@ it fun (the console, the menu and the D-pad) and rebuilds how it looks and works
   hex and katakana in two depth layers, under faint CRT scanlines.
 - **The section pages** share one stylesheet, [`detail.css`](detail.css), with a dark-and-gold
   theme. Classes are shown on a timeline because the semesters really are a sequence.
-- **The icons** are one hand-drawn set: 41 SVGs in the same gold line style, replacing a mix of
-  clip art and stock photos.
+- **The icons** are one hand-drawn set of 48 SVGs in the same gold line style. Each one draws the
+  real artifact of its subject rather than a stock metaphor: a slope field for Differential
+  Equations, a CMOS inverter for Digital IC Design, the pipeline staircase for Computer
+  Architecture, a kinship chart for Anthropology.
 - **The class content** is checked against the official
   [TAMU course catalog](https://catalog.tamu.edu/undergraduate/course-descriptions/). Each
   impact note says what the class led to, such as which later courses it's a prerequisite for.
@@ -123,8 +125,11 @@ Then go to <http://localhost:8765>. Any static server works too, for example
 - **New job or internship**: add it to the top of the list in [`resume-data.js`](resume-data.js).
 - **New class, project or activity**: copy an existing `<article>` block in the matching page
   and point its `<img>` at an icon in `images/`.
-- **New icon**: icons are 48×48 SVGs drawn with a `#ead7ab` stroke and one `#f3b544` accent.
-  Copy any file in `images/classes/` as a starting point.
+- **New icon**: icons are 48×48 SVGs on a `#ead7ab` stroke with `#f3b544` reserved for whatever
+  the subject is actually about — the grouped pair in the Karnaugh map, the anomalous point in the
+  scatter, the one diverging trace. Stroke weights carry hierarchy (about 1.0–1.3 for construction
+  and annotation lines, 1.5–2.2 for the subject), and fills are fine where the real diagram has
+  them. Keep everything inside roughly 2–46 so nothing clips in the tile.
 
 ## Hosting
 
